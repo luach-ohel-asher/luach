@@ -1,5 +1,5 @@
 /* שומר את האפליקציה ואת הקבצים במכשיר, כדי שהלוח ימשיך לעבוד בלי אינטרנט וכל סרטון יורד פעם אחת בלבד */
-const V = "1.6.2", SHELL = "shell-" + V, MEDIA = "media", LIB = "lib";
+const V = "1.7.0", SHELL = "shell-" + V, MEDIA = "media", LIB = "lib";
 const FILES = ["./", "index.html", "cloud.js", "config.js", "purify.min.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 let auth = null;
 const box = async v => { const c = await caches.open("auth"); if (v === undefined) return (await c.match("/auth"))?.json(); if (v === null) return c.delete("/auth"); return c.put("/auth", new Response(JSON.stringify(v))) };
