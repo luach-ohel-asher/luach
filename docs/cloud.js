@@ -1,6 +1,6 @@
 /* שכבת הענן של האפליקציה העצמאית. מספקת ללוח את אותם שירותים שהיו לו בתוך קלוד (שמירה, קבצים, חיבור חי), מול Supabase. */
 (() => {
-const VERSION = "1.3.1";
+const VERSION = "1.5.0";
 const ls = { get: k => { try { return localStorage.getItem(k) } catch { return null } }, set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v) } catch {} } };
 const el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) { if (v == null || v === false) continue; if (n.startsWith("on")) e.addEventListener(n.slice(2), v); else if (n === "style") e.style.cssText = v; else if (n === "disabled" || n === "value") e[n] = v; else e.setAttribute(n, v) } e.append(...k.flat(9).filter(x => x != null && x !== false)); return e };
 const cfg = window.LM_CONFIG || {};
