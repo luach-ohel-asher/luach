@@ -123,5 +123,5 @@ begin
     where not public.may_answer(b.id)), '[]');
 end $$;
 
-revoke execute on function public.add_board(uuid,text), public.join_board(text), public.save_client(uuid,text,text,text,text,text,text,int,int), public.client_code(uuid), public.drop_client(uuid), public.admin_orgs(), public.client_card(uuid), public.admin_support(), public.screen_here() from public, anon;
-grant execute on function public.add_board(uuid,text), public.join_board(text), public.save_client(uuid,text,text,text,text,text,text,int,int), public.client_code(uuid), public.drop_client(uuid), public.admin_orgs(), public.client_card(uuid), public.admin_support(), public.screen_here() to authenticated;
+revoke execute on function public.add_board(uuid,text), public.join_board(text), public.save_client(uuid,text,text,text,text,text,text,int,int), public.client_code(uuid), public.admin_orgs(), public.client_card(uuid), public.admin_support(), public.screen_here() from public, anon;
+grant execute on function public.add_board(uuid,text), public.join_board(text), public.save_client(uuid,text,text,text,text,text,text,int,int), public.client_code(uuid), public.admin_orgs(), public.client_card(uuid), public.admin_support(), public.screen_here() to authenticated;
